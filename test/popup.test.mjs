@@ -100,6 +100,9 @@ test('a Firefox popup does not call the unlock server before the tab is open', a
   Object.defineProperty(dom.window.navigator, 'userAgent', { get: () => 'Mozilla/5.0 Firefox/140.0', configurable: true });
   const doc = dom.window.document;
   await waitFor(() => doc.querySelector('[data-act="unlock"]'));
+  const enPro = doc.getElementById('proBox').textContent;
+  assert.match(enPro, /Buy Pro – 99 DKK \(about €13\)/);
+  assert.match(enPro, /99 DKK \(about €13\) incl\. VAT/);
   let called = 0;
   dom.window.fetch = async () => { called++; throw new Error('no'); };
   doc.getElementById('unlockCode').value = 'TABM-TEST-CODE-HERE';
