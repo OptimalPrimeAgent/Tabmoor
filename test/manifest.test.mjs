@@ -9,11 +9,11 @@ import { rootDir } from './harness.mjs';
 const ext = path.join(rootDir, 'extension');
 const read = name => fs.readFileSync(path.join(ext, name), 'utf8');
 
-test('manifests are 0.3.0 with no host permission and Chrome 113 for Ed25519', () => {
+test('manifests are 0.3.1 with no host permission and Chrome 113 for Ed25519', () => {
   const chrome = JSON.parse(read('manifest.json'));
   const firefox = JSON.parse(read('manifest.firefox.json'));
-  assert.equal(chrome.version, '0.3.0');
-  assert.equal(firefox.version, '0.3.0');
+  assert.equal(chrome.version, '0.3.1');
+  assert.equal(firefox.version, '0.3.1');
   assert.equal(chrome.minimum_chrome_version, '113');
   assert.equal(chrome.host_permissions, undefined);
   assert.equal(chrome.optional_host_permissions, undefined);
@@ -44,13 +44,13 @@ test('network calls are only redeem and release, with no Lemon Squeezy left', ()
 test('build emits chrome, firefox and edge packages without the listing draft', () => {
   execFileSync(process.execPath, [path.join(rootDir, 'scripts', 'build.mjs')], { cwd: rootDir });
   const dist = path.join(rootDir, 'dist');
-  for (const name of ['tabmoor-chrome-0.3.0.zip', 'tabmoor-firefox-0.3.0.zip', 'tabmoor-edge-0.3.0.zip']) {
+  for (const name of ['tabmoor-chrome-0.3.1.zip', 'tabmoor-firefox-0.3.1.zip', 'tabmoor-edge-0.3.1.zip']) {
     assert.equal(fs.existsSync(path.join(dist, name)), true);
   }
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'tabmoor-zip-'));
-  execFileSync('unzip', ['-q', path.join(dist, 'tabmoor-firefox-0.3.0.zip'), '-d', tmp]);
+  execFileSync('unzip', ['-q', path.join(dist, 'tabmoor-firefox-0.3.1.zip'), '-d', tmp]);
   const manifest = JSON.parse(fs.readFileSync(path.join(tmp, 'manifest.json'), 'utf8'));
-  assert.equal(manifest.version, '0.3.0');
+  assert.equal(manifest.version, '0.3.1');
   assert.equal(manifest.optional_host_permissions, undefined);
   assert.equal(fs.existsSync(path.join(tmp, 'unlock.js')), true);
   assert.equal(fs.existsSync(path.join(tmp, 'license.js')), false);

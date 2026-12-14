@@ -1,4 +1,4 @@
-# Tabmoor 0.3.0 store text
+# Tabmoor 0.3.1 store text
 
 Support contact: ptd.fullstack@gmail.com
 
@@ -6,7 +6,7 @@ Support contact: ptd.fullstack@gmail.com
 
 Replace "makes no network requests" / "foretager ingen netværkskald" with: the extension makes no network requests except when you unlock Pro or deactivate it on this browser.
 
-Pro is 99 DKK incl. VAT, one-time, lifetime, up to 3 browsers. Payment is handled by Stripe (via Link), who is the merchant of record. Free stays unlimited sessions and the 10 most recent automatic backups.
+Pro is 99 DKK (about €13) incl. VAT, one-time, lifetime, up to 3 browsers. Payment is handled by Stripe (via Link), who is the merchant of record. Free stays unlimited sessions and the 10 most recent automatic backups.
 
 Buy link: https://buy.stripe.com/fZu9AV0JDaBy6aG1v118c00
 After payment the buyer gets an unlock code on https://tabmoor-unlock.tabmoor.workers.dev/success and pastes it under Pro.
@@ -15,7 +15,7 @@ After payment the buyer gets an unlock code on https://tabmoor-unlock.tabmoor.wo
 
 Privacy first: tabs and sessions stay on your computer. Tabmoor makes no network requests, except when you unlock Pro or deactivate it on this browser. No ads, no tracking and no account. Private windows are never saved.
 
-Tabmoor Pro is a one-time purchase of 99 DKK incl. VAT (lifetime, up to 3 browsers). It keeps 50 rolling automatic backups, tags and folders, lazy tab restore, and one backup per day for 30 days. Payment is handled by Stripe. After checkout you get an unlock code. Open Tabmoor, choose Pro, and enter the code. It works on up to 3 browsers. Support: ptd.fullstack@gmail.com
+Tabmoor Pro is a one-time purchase of 99 DKK (about €13) incl. VAT (lifetime, up to 3 browsers). It keeps 50 rolling automatic backups, tags and folders, lazy tab restore, and one backup per day for 30 days. Payment is handled by Stripe. After checkout you get an unlock code. Open Tabmoor, choose Pro, and enter the code. It works on up to 3 browsers. Support: ptd.fullstack@gmail.com
 
 ## Dansk beskrivelse, ekstra afsnit
 
